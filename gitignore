@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# Outputs (optional — remove these lines if you want to commit outputs)
+# outputs/*.html
+# outputs/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
